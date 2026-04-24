@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: fct_employee_compensation
+    description: >
+      Consumption-ready compensation fact table. Adds calculated total_compensation
+      and a tenure_bracket derived from dataset history. Intended for department
+      heads and budget analysts.
+    columns:
+      - name: year
+        tests:
+          - not_null
+
+      - name: year_type
+        tests:
+          - not_null
+
+      - name: department
+        tests:
+          - not_null:
+              config:
+                severity: warn
+
+      - name: total_compensation
+        description: salaries + overtime + other_salaries. Narrower than the source's field of the same name.
+        tests:
+          - not_null
+
+      - name: tenure_bracket
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - 'Unknown (pre-2017 data)'
+                  - '0-1 years'
+                  - '2-3 years'
+                  - '4-5 years'
+                  - '6-7 years'
+                  - '8+ years'

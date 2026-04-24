@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: sfgov
+    database: DATASF_COMPENSATION
+    schema: RAW
+    description: SF Controller's Office compensation dataset, loaded from quarterly CSV drops.
+    tables:
+      - name: employee_compensation_raw
+        description: >
+          One row per employee per year-type (fiscal/calendar). Loaded as all-VARCHAR
+          so malformed rows don't fail the COPY; types are enforced in staging.
+        columns:
+          - name: employee_name
+            description: >
+              Contains real names for 2017+ rows and numeric IDs for 2013-2016 rows.
+              This split reflects a publication-policy change by the City.

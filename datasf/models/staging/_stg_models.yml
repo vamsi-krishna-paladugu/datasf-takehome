@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: stg_employee_compensation
+    description: >
+      Typed, cleaned compensation records. Grain is one row per employee per
+      year per year-type. Pre-2017 rows use numeric IDs in employee_identifier;
+      2017+ rows use real names (see publication_era).
+    columns:
+      - name: year_type
+        description: Fiscal (Jul-Jun) or Calendar (Jan-Dec). Don't mix without filtering.
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Fiscal', 'Calendar']
+
+      - name: year
+        tests:
+          - not_null
+
+      - name: department
+        tests:
+          - not_null:
+              config:
+                severity: warn
+
+      - name: employee_identifier
+        description: Name for 2017+, numeric ID otherwise. PII-sensitive for named rows.
+        tests:
+          - not_null
+
+      - name: publication_era
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['named', 'anonymized']

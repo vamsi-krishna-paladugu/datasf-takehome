@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# dbt
+datasf/target/
+datasf/dbt_packages/
+datasf/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env
+profiles.yml
+creds.txt
+
+*.csv
+Employee_Compensation_*
+
+screenshots/
+
+output.docx
+*.pdf

@@ -1,0 +1,80 @@
+[0m17:53:06.632408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A08543510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A084E0510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A0850E7D0>]}
+
+
+============================== 17:53:06.639196 | 4a3586f4-71b3-4bb3-ae37-031e1764e9e9 ==============================
+[0m17:53:06.639196 [info ] [MainThread]: Running with dbt=1.11.8
+[0m17:53:06.639782 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vamsi\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init datasf', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:53:06.865205 [info ] [MainThread]: A project called datasf already exists here.
+[0m17:53:06.867111 [debug] [MainThread]: Command `dbt init` succeeded at 17:53:06.866516 after 0.31 seconds
+[0m17:53:06.867111 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A0850E710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A0817BC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239FFEC1F50>]}
+[0m17:53:06.867111 [debug] [MainThread]: Flushing usage events
+[0m17:53:07.304598 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:47:44.228535 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6B091AF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6B4E87890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6B4E8B710>]}
+
+
+============================== 22:47:44.244465 | 076b4380-d67e-4921-b4b9-b50569740f5c ==============================
+[0m22:47:44.244465 [info ] [MainThread]: Running with dbt=1.11.8
+[0m22:47:44.246508 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vamsi\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:47:44.477635 [info ] [MainThread]: dbt version: 1.11.8
+[0m22:47:44.478542 [info ] [MainThread]: python version: 3.11.9
+[0m22:47:44.478542 [info ] [MainThread]: python path: C:\Users\vamsi\Downloads\datasf-takehome\venv\Scripts\python.exe
+[0m22:47:44.478542 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m22:47:44.831417 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:47:44.831886 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:47:44.831886 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m22:47:44.882614 [info ] [MainThread]: Using profiles dir at C:\Users\vamsi\.dbt
+[0m22:47:44.882614 [info ] [MainThread]: Using profiles.yml file at C:\Users\vamsi\.dbt\profiles.yml
+[0m22:47:44.882614 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\vamsi\Downloads\datasf-takehome\dbt_project.yml
+[0m22:47:44.882614 [info ] [MainThread]: adapter type: snowflake
+[0m22:47:44.882614 [info ] [MainThread]: adapter version: 1.11.4
+[0m22:47:44.892087 [info ] [MainThread]: Configuration:
+[0m22:47:44.893032 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:47:44.893783 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m22:47:44.894373 [info ] [MainThread]: Required dependencies:
+[0m22:47:44.895044 [debug] [MainThread]: Executing "git --help"
+[0m22:47:44.956516 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:47:44.957521 [debug] [MainThread]: STDERR: "b''"
+[0m22:47:44.958525 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:47:44.959786 [info ] [MainThread]: Connection:
+[0m22:47:44.959786 [info ] [MainThread]:   account: pka12203.east-us-2.azure
+[0m22:47:44.960781 [info ] [MainThread]:   user: vamsikrishna17
+[0m22:47:44.961835 [info ] [MainThread]:   database: DATASF_COMPENSATION
+[0m22:47:44.961835 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m22:47:44.962830 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m22:47:44.963829 [info ] [MainThread]:   schema: STAGING
+[0m22:47:44.963829 [info ] [MainThread]:   authenticator: None
+[0m22:47:44.964781 [info ] [MainThread]:   oauth_client_id: None
+[0m22:47:44.965119 [info ] [MainThread]:   query_tag: None
+[0m22:47:44.966160 [info ] [MainThread]:   client_session_keep_alive: False
+[0m22:47:44.966160 [info ] [MainThread]:   host: None
+[0m22:47:44.967181 [info ] [MainThread]:   port: None
+[0m22:47:44.967181 [info ] [MainThread]:   proxy_host: None
+[0m22:47:44.968194 [info ] [MainThread]:   proxy_port: None
+[0m22:47:44.968194 [info ] [MainThread]:   protocol: None
+[0m22:47:44.969275 [info ] [MainThread]:   connect_retries: 1
+[0m22:47:44.970237 [info ] [MainThread]:   connect_timeout: None
+[0m22:47:44.970237 [info ] [MainThread]:   retry_on_database_errors: False
+[0m22:47:44.971195 [info ] [MainThread]:   retry_all: False
+[0m22:47:44.971195 [info ] [MainThread]:   insecure_mode: False
+[0m22:47:44.972194 [info ] [MainThread]:   reuse_connections: True
+[0m22:47:44.972194 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m22:47:44.974203 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m22:47:44.976112 [info ] [MainThread]: Registered adapter: snowflake=1.11.4
+[0m22:47:45.498978 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m22:47:49.217163 [debug] [MainThread]: Using snowflake connection "debug"
+[0m22:47:49.217163 [debug] [MainThread]: On debug: select 1 as id
+[0m22:47:49.219174 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:47:51.089820 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.883 seconds
+[0m22:47:51.105702 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:47:51.106713 [info ] [MainThread]: [31m1 check failed:[0m
+[0m22:47:51.106713 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\vamsi\Downloads\datasf-takehome\dbt_project.yml> not found
+
+[0m22:47:51.106713 [debug] [MainThread]: Command `dbt debug` failed at 22:47:51.106713 after 6.98 seconds
+[0m22:47:51.106713 [debug] [MainThread]: Connection 'debug' was left open.
+[0m22:47:51.106713 [debug] [MainThread]: On debug: Close
+[0m22:47:51.210874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6B6F37CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6B6011050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6B830A9D0>]}
+[0m22:47:51.210874 [debug] [MainThread]: Flushing usage events
+[0m22:47:51.708563 [debug] [MainThread]: An error was encountered while trying to flush usage events
